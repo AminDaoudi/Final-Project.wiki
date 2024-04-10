@@ -1,7 +1,7 @@
 
 # Setting Up Management Server
 ---
-Setting up the management server will allow for GUI configuration of systems on out network. Before the system becomes domain joined however, it must be set up like any other box. Use the following information as reference.
+Setting up the management server will allow for GUI configuration of systems on the network. Before the system becomes domain joined however, it must be set up like any other box. Use the following information as reference.
 
 ```
 * Hostname:     mgmt01
