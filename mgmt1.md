@@ -35,7 +35,7 @@ Go to the following DIR in control panel:
 ```
 Control Panel\System and Security\System
 ```
-Select `change settings` under the `Computer name, domain and workgroup settings`. The following option should be avalible:
+Select `Change settings` under the `Computer name, domain and workgroup settings`. The following option should be avalible:
 
 ![join_domain](https://github.com/AminDaoudi/Final-Project/assets/113952618/babe7a92-2278-4d50-806e-02c384af325e)
 
