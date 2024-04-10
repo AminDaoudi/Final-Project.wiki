@@ -22,6 +22,24 @@ sconfig
 
 From the SConfig menu, choose option `8` to edit network settings. Select the option to set primary DNS, and set it as the IP for the domain controller in our case `172.16.1.12`
 
+
+> If you are editing DNS through GUI the result should look something like this:
+
+![dns_conf](https://github.com/AminDaoudi/Final-Project/assets/113952618/7dca3a6f-d513-4ca3-8e36-bdcb30c75c64)
+
 ### Join The Domain
 ---
-After configuring DNS you will now be able to join the domain
+After configuring DNS you will now be able to join the domain. Go through the following steps:
+
+Go to the following DIR in control panel:
+```
+Control Panel\System and Security\System
+```
+Select `change settings` under the `Computer name, domain and workgroup settings`. The following option should be avalible:
+
+![join_domain](https://github.com/AminDaoudi/Final-Project/assets/113952618/babe7a92-2278-4d50-806e-02c384af325e)
+
+Navigate the the `change` button and select Domain. Enter the information for the domain, as well as an authorized domain username and password. After doing this the system should restart and you should be able to log in with your domain credentials. 
+
+
+
