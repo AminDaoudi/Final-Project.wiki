@@ -1,4 +1,4 @@
-## Setting Up The First Domain Controller
+# Setting Up The First Domain Controller
 ---
 In order to create our domain, we must first set up a domain controller. This will be done with the dc01 system with the following specifications:
 ```
