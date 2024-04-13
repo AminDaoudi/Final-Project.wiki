@@ -14,7 +14,7 @@ OS Type:          Ubuntu Server
 Before now, all out Linux systems have been rhel based, and network config was easily done through `nmtui`. This server is running Ubuntu, which means that we will be using `netplan`.
 
 Edit the following config in `/etc/netplan/00-installer-config.yaml`
-```
+```yaml
 network:
   version: 2
   ethernets:
@@ -32,7 +32,7 @@ network:
 
 To apply the network configuration, run the following command:
 
-```
+```bash
 netplan apply
 ```
 > Make sure to test network connectivity!
@@ -45,7 +45,7 @@ Before ansible is installed, we need to create a user that can run on the ansibl
 
 For each ansible node, do the following:
 
-```
+```bash
 useradd deployer
 passwd deployer
 usermod -aG wheel deployer
@@ -54,7 +54,7 @@ usermod -aG wheel deployer
 ### Creating and Distributing Keys
 
 Now that each node has a named user, it is time to generate a keypair for `mgmt02`. This will be done using the following command:
-```
+```bash
 ssh-keygen
 ```
 > Make sure to use a passphrase, and take note of the key installation path
