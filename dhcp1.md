@@ -64,4 +64,19 @@ To make dhcpd run on startup use the following command:
 ```
 systemctl enable dhcpd
 ```
+## Configure Firewall
+
+This primary server will be accessible by the secondary server via port 847. A firewall rule needs to be made in order to accommodate this:
+
+Add the port:
+```
+firewall-cmd --add-port=857/tcp --permanent
+```
+> This command adds the port and sets it to permanent, make sure to run as sudo
+
+Reload firewalld:
+```
+firewall-cmd --reload
+```
+> Output should be success
 
