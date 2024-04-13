@@ -62,7 +62,7 @@ ssh-keygen
 #### Distributing the keys
 
 Propagating public keys is a simple process with the `ssh-copy-id` command. Use the following as a reference:
-```
+```bash
 ssh-copy-id <user>@<hostname>
 ```
 > You will need the password of the target host
@@ -78,7 +78,7 @@ eval $(ssh-agent -s)
 > This should give a PID output
 
 Add time:
-```
+```bash
 ssh-add -t <time_in_seconds>
 ```
 > The amount of seconds provided will be the amount of time before being repromoted for the passphrase. 
@@ -87,7 +87,7 @@ ssh-add -t <time_in_seconds>
 # Installing Ansible:
 
 Ansible can be installed using `apt` on Debian based distros:
-```
+```bash
 sudo apt install ansible sshpass python3-paramiko
 ```
 > Check to make sure installation was successful with `ansible --version`
@@ -119,7 +119,7 @@ ansible-shell_type=powershell
 ## Making a playbook
 
 This is a playbook example for installing the `nmap` package on `REDHAT` and `Debian` based distros:
-```
+```yml
 ---
 - hosts: linux
   tasks:
@@ -142,7 +142,7 @@ This is a playbook example for installing the `nmap` package on `REDHAT` and `De
 ## Running the playbook
 
 This playbook will be running against the `linux` hosts defined in the `hosts` file. Run the playbook with the following command:
-```
+```bash
 ansible-playbook -i <name_of_host_file> <name_of_playbook>
 ```
 > If everything is configured correctly, nmap should be installed on the target nodes. 
