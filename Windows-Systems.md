@@ -1,5 +1,3 @@
-# Windows Systems
-
 ## Domain Controllers
 * [DC01](https://github.com/AminDaoudi/Final-Project/wiki/dc1)
 * [DC02](https://github.com/AminDaoudi/Final-Project/wiki/dc2)
