@@ -27,6 +27,21 @@ In order for ansible to automate tasks as an elivated user on multiple machines,
 ```
 > Replace `<ansible_account>` with your ansible user
 
+# Join Linux Domain
+
+**Install Realmd**
+```
+sudo yum install -y realmd samba samba-common oddjob oddjob-mkhomedir sssd
+```
+> Before joining the domain make sure you clocks are in sync
+
+## Join the Domain
+Use the following to join the domain
+```
+realm join --user-your-domain-admin-username@yourdomain.local 
+```
+> To check if the system is domain joined, type this in the terminal: `realm list`
+
 
 More information coming soon for ansible application deployment...
 
