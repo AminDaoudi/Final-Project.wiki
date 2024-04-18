@@ -16,11 +16,11 @@ adduser <ansible_user>
 passwd <ansible_user>
 usermod -aG wheel <ansible_user>
 ```
-> Test elivation to root by signing out and then signing in under the new account. 
+> Test elevation to root by signing out and then signing in under the new account. 
 ---
 
-## Add passwordless Elivation
-In order for ansible to automate tasks as an elivated user on multiple machines, an entry must be made in the sudoers file so that out ansible account can elivate without a password. Add the following edits to a new file in: `/etc/sudoers.d/mgmt02`
+## Add passwordless Elevation
+In order for ansible to automate tasks as an elevated user on multiple machines, an entry must be made in the sudoers file so that out ansible account can elevate without a password. Add the following edits to a new file in: `/etc/sudoers.d/mgmt02`
 
 ```
 <ansibel_account>   ALL=(ALL)   NOPASSWD: ALL
