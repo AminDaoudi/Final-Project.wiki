@@ -14,7 +14,7 @@ In order to set up Windows DFS, we will need to network the system, and join it 
 ## Add To Server Manager
 
 Add dfs01 to the server manager
-
+![image](https://github.com/AminDaoudi/Final-Project/assets/89942514/524678ec-c6f3-4527-9a52-7a8248908245)
 # Need to do the following
 
 * Set Powershell as default through ssh
