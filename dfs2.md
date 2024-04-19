@@ -8,6 +8,7 @@ In order to set up Windows DFS, we will need to network the system, and join it 
 * DNS Server:       172.16.1.12, 172.16.1.13
 * Domain:           group.local
 ```
+![image](https://github.com/AminDaoudi/Final-Project/assets/89942514/601e50eb-ffe6-44c9-ba3d-922532d27308)
 
 ## Add To Server Manager
 
