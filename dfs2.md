@@ -38,6 +38,14 @@ $Parameters =@{
     ReadAccess = 'Domain Users'
 }
 ```
+
+Before making the share, a share directory must be created as defined in the parameters. To make the share dir, run the following command:
+
+```powershell
+New-Item -ItemType Directory -Path C:\dfs2
+```
+> Output should show successful creation of the directory
+
 Make the share using your newly configured params with the following command:
 ```powershell
 New-SmbShare @Parameters
