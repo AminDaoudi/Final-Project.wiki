@@ -38,7 +38,7 @@ Still using the remote powershell window, create a share. In this example I crea
 ```powershell
 $Parameters =@{
     Name = 'dfs1'
-    Path = 'D:\dfs1'
+    Path = 'C:\dfs1'
     FullAccess = 'Domain Admins'
     ReadAccess = 'Domain Users'
 }
