@@ -19,3 +19,27 @@ Add dfs02 to the server manager
 * Set Powershell as default through ssh
 * Update inventory.txt on mgmt02 so dc01 & dc02 can be managed through Ansible
 
+# Installing File Services
+
+Install File Service role on dfs01, this can be done with the following powershell command:
+```powershell
+Install-WindowsFeature File-Services
+```
+> Make sure this is installed on `dfs02`, not server manager
+
+# Create a Share
+
+Still using the remote powershell window, create a share. In this example I create a share called `dfs1` with a path to `D:\dfs1`, I give `Domain Admins` full access while restricting `Domain Users` to read only.
+```powershell
+$Parameters =@{
+    Name = 'dfs2'
+    Path = 'D:\dfs2'
+    FullAccess = 'Domain Admins'
+    ReadAccess = 'Domain Users'
+}
+```
+Make the share using your newly configured params with the following command:
+```powershell
+New-SmbShare @Parameters
+```
+>If the command is run successfully there will be an output that lists Name, ScopeName, Path, and Description.
