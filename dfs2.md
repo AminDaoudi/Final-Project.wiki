@@ -51,3 +51,28 @@ Make the share using your newly configured params with the following command:
 New-SmbShare @Parameters
 ```
 >If the command is run successfully there will be an output that lists Name, ScopeName, Path, and Description.
+
+# Installing DFS
+The first task is installing roles on the systems as listed below.
+
+On [mgmt01](https://github.com/AminDaoudi/Final-Project/wiki/mgmt1), run powershell as an elevated user and install the following features:
+```powershell
+Install-WindowsFeature "FS-DFS-Namespace", "RSAT-DFS-Mgmt-Con", "FS-DFS-Replication"
+```
+
+On [dfs01](https://github.com/AminDaoudi/Final-Project/wiki/dfs1), install the `DFS Replication` feature using powershell.
+```powershell
+Install-WindowsFeature "FS-DFS-Replication"
+```
+**Make sure to install `DFS Replication` on [dfs02](https://github.com/AminDaoudi/Final-Project/wiki/dfs2).**
+
+## Create A Namespace
+
+A GUI on [mgmt01](https://github.com/AminDaoudi/Final-Project/wiki/mgmt1) is provided to setup DFS, however it can also be done through powershell. To launch the tool, open `DFS Management`.
+
+1. In the console tree, right click the **Namespace** node, then click **New Namespace**
+2. Locate the target server to install the Namespace Server, in this example, I will be using **mgmt01**
+3. 
+
+
+
