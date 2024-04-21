@@ -74,12 +74,40 @@ Install-WindowsFeature "FS-DFS-Replication"
 **Make sure to install `DFS Replication` on [dfs02](https://github.com/AminDaoudi/Final-Project/wiki/dfs2).**
 
 ## Create A Namespace
-
 A GUI on [mgmt01](https://github.com/AminDaoudi/Final-Project/wiki/mgmt1) is provided to setup DFS, however it can also be done through powershell. To launch the tool, open `DFS Management`.
 
 1. In the console tree, right click the **Namespace** node, then click **New Namespace**
 2. Locate the target server to install the Namespace Server, in this example, I will be using **mgmt01**
-3. 
+3. Enter the a **Name** for the server, in this example, **dfsshare** is used. 
+4. Click the **Edit Settings** box below, select the bubble **All users have read and write permissions** and move on to the next step.
+5. Select **Domain-based namespace** then click **Next** and **Create**.
+
+## Create a folder in the DFS Namespace
+This folder represents the storage directory of the file system. To setup this folder, follow the instructions below:
+
+1. In the console tree under namespaces, right click the new namespace that was just created and select **New Folder**
+2. Enter a **Name** for the folder, **SYS265** is the name used in this example.
+3. Click the **Add** button and enter the dfs server share path, again in this example: `\\dfs01\dfs1` & `\\dfs02\dfs2`. Once all servers are selected, press **Ok**.
+4. Select **Yes** when prompted to create a **Replication Group**
+5. Confirm **Replication group name** and **Replication folder name**
+6. Select a **Primary Member**, this is important **DO NOT FORGET THIS**. In this example, **dfs01** is selected as the primary.
+7. Select **Full Mesh**
+8. Finish the install wizard, and confirm everything is correct.
+
+### Test Access to the DFS share
+Move to a different machine, in this case wks01. The share should be accessible by the UNC shown in **DFS Management**.
+
+Example:
+```
+\\group.local\dfsshare
+```
+> Because dfs01 was selected as the primary server, only files that were on dfs01 at the time of replication will show up in the DFS share.
+
+
+
+
+
+
 
 
 
