@@ -1,6 +1,6 @@
 # Wiki Index
 
-## Complete Index Of Machines in Order of Deployment
+## Completed Index Of Machines
 
 
 1. [FW01](https://github.com/AminDaoudi/Final-Project/wiki/fw)
