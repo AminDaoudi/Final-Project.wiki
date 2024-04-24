@@ -4,7 +4,7 @@
 ```
  * WAN IP                10.0.17.102
  * WAN Upstream IP       10.0.17.2
- * LAN IP                172.16.2.1
+ * LAN IP                172.16.1.2
  * Subnet                255.255.255.0
 ```
 
