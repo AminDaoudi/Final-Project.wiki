@@ -1,8 +1,4 @@
-# Docker 
-
-Some notes:
-
- * https://hub.docker.com/_/mediawiki
+# Docker
 
  ## Network Specifications
  ```
@@ -35,18 +31,18 @@ netplan apply
 ```
 
 ## Set Hostname
-1. Run **hostnamectl set-hostname <hostname>**
+1. Run **hostnamectl set-hostname hostname**
 2. Reboot the machine using the **reboot** command
 
 ## Create A Named Sudo User
-1. useradd <username>
-2. usermod -aG sudo <username>
+1. useradd username
+2. usermod -aG sudo username
 3. Log out, then log into the new user, test root elevation.
 
 ## Update DNS Records
 1. On **MGMT01** open **Server Manager**
 2. Righ Click on a **Domain Controller** and select **DNS Manager**
-3. Navigate through the file tree to: **<domain_controller.domain.suffix> -> Forward Lookup Zones -> <domain.suffix>**
+3. Navigate through the file tree to: **domain_controller.domain.suffix -> Forward Lookup Zones -> domain.suffix**
 4. Right click on your domain: **group.local** and select **New Host (A or AAAA)...**
 5. Enter the **hostname** of the new system: **docker01**
 6. Enter the **IP address** of the new system: **172.16.1.5**
@@ -78,13 +74,13 @@ systemctl status docker
 ## Configure Docker without Sudo 
 1. Add the named sudo user to the docker group with the following:
 ```bash
-sudo usermod -aG docker ${<named_sudo_user>}
+sudo usermod -aG docker ${USER}
 ```
 > log out the log back in to see the change by running the **groups** command
 
 # Deploy Wiki Service Using Docker
 1. To Deploy a container using mediawiki, run the following command:
 ```bash
-docker run --name <container_name> -p 8080:80 -d mdeiawiki
+docker run --name container_name -p 8080:80 -d mdeiawiki
 ```
-> This command will pull **mediawiki** and open it on port 8080. It can be accessed via a browser using: **http://<docker_hostname>:8080
+> This command will pull **mediawiki** and open it on port 8080. It can be accessed via a browser using: **http://docker_hostname:8080**
