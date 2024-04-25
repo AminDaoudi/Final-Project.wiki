@@ -1,19 +1,19 @@
 # Wiki Index
 
-## Completed Index Of Machines
+## Completed Index Of Machines In Order of Deployment:
 
 
 * [FW01](https://github.com/AminDaoudi/Final-Project/wiki/fw)
 
+* [WKS01](https://github.com/AminDaoudi/Final-Project/wiki/w1)
+
 * [DC01](https://github.com/AminDaoudi/Final-Project/wiki/dc1)
+
+* [MGMT01](https://github.com/AminDaoudi/Final-Project/wiki/mgmt1)
 
 * [DC02](https://github.com/AminDaoudi/Final-Project/wiki/dc2)
 
-* [WKS01](https://github.com/AminDaoudi/Final-Project/wiki/w1)
-
 * [WKS02](https://github.com/AminDaoudi/Final-Project/wiki/w2)
-
-* [MGMT01](https://github.com/AminDaoudi/Final-Project/wiki/mgmt1)
 
 * [MGMt02](https://github.com/AminDaoudi/Final-Project/wiki/mgmt2)
 
