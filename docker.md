@@ -81,3 +81,10 @@ systemctl status docker
 sudo usermod -aG docker ${<named_sudo_user>}
 ```
 > log out the log back in to see the change by running the **groups** command
+
+# Deploy Wiki Service Using Docker
+1. To Deploy a container using mediawiki, run the following command:
+```bash
+docker run --name <container_name> -p 8080:80 -d mdeiawiki
+```
+> This command will pull **mediawiki** and open it on port 8080. It can be accessed via a browser using: **http://<docker_hostname>:8080
