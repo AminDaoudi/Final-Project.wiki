@@ -4,8 +4,9 @@ In order to set up Windows DFS, we will need to network the system and join it t
 ```
 * Hostname:         dfs01
 * IP Address:       172.16.1.21
+* Subnet Mask:      255.255.255.0
 * Default Gateway:  172.16.1.2
-* DNS Server:       172.16.1.12, 172.16.1.13
+* DNS Servers:      172.16.1.12, 172.16.1.13
 * Domain:           group.local
 ```
 > This will be the main document for installing DFS, dfs02 will be linked in this document when it is required. 

@@ -2,11 +2,12 @@
 
 ### Basic Network Config:
 ```
-Hostname:         mgmt02
-IP Address:       172.16.1.16
-Default Gateway:  172.16.1.2
-DNS Servers:      172.16.1.12, 172.16.1.13
-OS Type:          Ubuntu Server
+* Hostname:         mgmt02
+* IP Address:       172.16.1.16
+* Subnet Mask:      255.255.255.0
+* Default Gateway:  172.16.1.2
+* DNS Servers:      172.16.1.12, 172.16.1.13
+* OS Type:          Ubuntu Server
 ```
 
 # Network Config
@@ -73,7 +74,7 @@ Sometimes it can be helpful to not type in your passphrase every time you want t
 
 Start the SSH agent using the following:
 ```bash
-eval $(ssh-agent -s)
+eval $(ssh-agent)
 ```
 > This should give a PID output
 
@@ -111,10 +112,11 @@ util01
 dc01
 dc02
 mgmt01
+dfs01
+dfs02
 [windows:vars]
 ansible-shell_type=powershell
 ```
-> Regarding the windows vars, all windows services that are configured to be ansible nodes must follow these instructions: [Setting Windows Up for Ansible]()
 
 ## Making a playbook
 

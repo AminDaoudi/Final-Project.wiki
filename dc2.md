@@ -1,11 +1,12 @@
 # Adding A Domain Controller
-In this network example, we are using redundant domain controllers to make the network more reliable. Setting up this domain controller is a much easier process now that the domain is created, and we can use the `mgmt01` GUI. To add this new system to the domain, use the following as a reference.
+In this network example, we are using redundant domain controllers to make the network more reliable. Setting up this domain controller is a much easier process now that the domain is created, and we can use the `mgmt01` GUI. To add this new system to the domain, use the following as a reference when setting up the network.
 ```
 * Hostname:          dc02
 * IP Address:        172.16.1.13
 * Subnet:            255.255.255.0
 * Default Gateway:   172.16.1.2
-* DNS:               172.16.2.12
+* DNS:               127.0.0.1, 172.16.1.12
+* Domain:            Group.local
 ```
 
 ## Joining the Domain
@@ -22,7 +23,7 @@ Move over to the Management system to add the secondary domain controller. Use t
 
  * Open Server Manager
  * Navigate to `Manage` at the top right of the window
- * Click `add server`, you should be able to add your secondary domain controller using its hostname
+ * Click `add server`, you should be able to add your secondary domain controller using its hostname: **dc02**
 
 ## Installing active Directory Features
 Once the server shows up in the server list, right-click it and go to install roles and features. Install the following role: `Active Directory Domain Services`

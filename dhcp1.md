@@ -1,10 +1,11 @@
 ## Device Specifications
 
 ```
-Hostname:         dhcp01
-IP Address:       172.16.1.10
-Default Gateway:  172.16.1.2
-DNS Servers:      172.16.1.12, 172.16.1.13
+* Hostname:         dhcp01
+* IP Address:       172.16.1.10
+* Subnet Mask:      255.255.255.0
+* Default Gateway:  172.16.1.2
+* DNS Servers:      172.16.1.12, 172.16.1.13
 ```
 
 ## Installing DHCP service

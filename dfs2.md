@@ -3,9 +3,10 @@
 In order to set up Windows DFS, we will need to network the system and join it to the domain. We will do this using sconfig using the following settings:
 ```
 * Hostname:         dfs02
-* IP Address:       172.16.1.22/24
+* IP Address:       172.16.1.22
+* Subnet Mask:      255.255.255.0
 * Default Gateway:  172.16.1.2
-* DNS Server:       172.16.1.12, 172.16.1.13
+* DNS Servers:      172.16.1.12, 172.16.1.13
 * Domain:           group.local
 ```
 ![image](https://github.com/AminDaoudi/Final-Project/assets/89942514/601e50eb-ffe6-44c9-ba3d-922532d27308)

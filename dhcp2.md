@@ -3,6 +3,7 @@
 ```
  * Hostname:         dhcp02
  * IP Address:       172.16.1.11
+ * Subnet Mask:      255.255.255.0
  * Default Gateway:  172.16.1.2
  * DNS Servers:      172.16.1.12, 172.16.1.13
 ```
