@@ -1,5 +1,5 @@
 # Adding A Domain Controller
-In this network example we are using redundant domain controllers to make the network more reliable. Setting up this domain controller is a much easier process now that the domain is created, and we can use the `mgmt01` GUI. To add this new system to the domain, use the following as a reference.
+In this network example, we are using redundant domain controllers to make the network more reliable. Setting up this domain controller is a much easier process now that the domain is created, and we can use the `mgmt01` GUI. To add this new system to the domain, use the following as a reference.
 ```
 * Hostname:          dc02
 * IP Address:        172.16.1.13
@@ -21,19 +21,19 @@ Using SConfig join the domain:
 Move over to the Management system to add the secondary domain controller. Use the following steps as a guide:
 
  * Open Server Manager
- * Naviage to `Manage` at the top right of the window
+ * Navigate to `Manage` at the top right of the window
  * Click `add server`, you should be able to add your secondary domain controller using its hostname
 
 ## Installing active Directory Features
-One the server shows up in the sever list, right click it and go to install roles and features. Install the following role: `Active Directory Domain Services`
+Once the server shows up in the server list, right-click it and go to install roles and features. Install the following role: `Active Directory Domain Services`
 
 ## Promote the server to a domain controller
-Click on the flag icon at the top right of server manager, there should be a tab to `promote this server to a domain controller`. Click this and configure using the following features:
+Click on the flag icon at the top right of the server manager, there should be a tab to `promote this server to a domain controller`. Click this and configure using the following features:
 
- * Add domain controller to existing domain
+ * Add a domain controller to an existing domain
  * Enter existing domain
  * Enter authorized domain credentials
- * Click install to begin installation
+ * Click Install to begin the installation
 
 Once everything is installed you should have two domain controllers running in your network. We can check that replication is working correctly by running the following command:
 ```
