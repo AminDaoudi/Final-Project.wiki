@@ -33,7 +33,7 @@ Password: pfsense
  * Disable the option to Block private networks from entering WAN
  * Set a new root password & username
 ```
-> For now the primary DNS is set to 8.8.8.8, this will not matter as we progress because we are going to be resolving local hostnames via a local DNS box. 
+> For now the primary DNS is set to the **Upstream Gateway**, as we progress because we are going to be resolving local hostnames via 2 local DNS boxes: **dc01** & **dc02**
 
 
 
