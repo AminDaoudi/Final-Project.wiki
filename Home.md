@@ -3,29 +3,29 @@
 ## Completed Index Of Machines
 
 
-1. [FW01](https://github.com/AminDaoudi/Final-Project/wiki/fw)
+* [FW01](https://github.com/AminDaoudi/Final-Project/wiki/fw)
 
-2. [DC01](https://github.com/AminDaoudi/Final-Project/wiki/dc1)
+* [DC01](https://github.com/AminDaoudi/Final-Project/wiki/dc1)
 
-3. [DC02](https://github.com/AminDaoudi/Final-Project/wiki/dc2)
+* [DC02](https://github.com/AminDaoudi/Final-Project/wiki/dc2)
 
-4. [WKS01](https://github.com/AminDaoudi/Final-Project/wiki/w1)
+* [WKS01](https://github.com/AminDaoudi/Final-Project/wiki/w1)
 
-5. [WKS02](https://github.com/AminDaoudi/Final-Project/wiki/w2)
+* [WKS02](https://github.com/AminDaoudi/Final-Project/wiki/w2)
 
-6. [MGMT01](https://github.com/AminDaoudi/Final-Project/wiki/mgmt1)
+* [MGMT01](https://github.com/AminDaoudi/Final-Project/wiki/mgmt1)
 
-7. [MGMt02](https://github.com/AminDaoudi/Final-Project/wiki/mgmt2)
+* [MGMt02](https://github.com/AminDaoudi/Final-Project/wiki/mgmt2)
 
-8. [DHCP01](https://github.com/AminDaoudi/Final-Project/wiki/dhcp1)
+* [DHCP01](https://github.com/AminDaoudi/Final-Project/wiki/dhcp1)
 
-9. [DHCP02](https://github.com/AminDaoudi/Final-Project/wiki/dhcp2)
+* [DHCP02](https://github.com/AminDaoudi/Final-Project/wiki/dhcp2)
 
-10. [Util01](https://github.com/AminDaoudi/Final-Project/wiki/util)
+* [Util01](https://github.com/AminDaoudi/Final-Project/wiki/util)
 
-12. [DFS01](https://github.com/AminDaoudi/Final-Project/wiki/dfs1)
+* [DFS01](https://github.com/AminDaoudi/Final-Project/wiki/dfs1)
 
-13. [DFS02](https://github.com/AminDaoudi/Final-Project/wiki/dfs2) 
+* [DFS02](https://github.com/AminDaoudi/Final-Project/wiki/dfs2) 
 
 **Other**
 [RVTM](https://github.com/AminDaoudi/Final-Project/wiki/RVTM)

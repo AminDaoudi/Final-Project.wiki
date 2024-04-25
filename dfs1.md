@@ -1,6 +1,6 @@
 # Setting Up DFS
 ---
-In order to set up Windows DFS, we will need to network the system, and join it to the domain. We will do this using sconfig using the following settings:
+In order to set up Windows DFS, we will need to network the system and join it to the domain. We will do this using sconfig using the following settings:
 ```
 * Hostname:         dfs01
 * IP Address:       172.16.1.21
@@ -8,7 +8,7 @@ In order to set up Windows DFS, we will need to network the system, and join it 
 * DNS Server:       172.16.1.12, 172.16.1.13
 * Domain:           group.local
 ```
-> This will be the main document for install DFS, dfs02 will be linked in this document when it is required. 
+> This will be the main document for installing DFS, dfs02 will be linked in this document when it is required. 
 
 ![image](https://github.com/AminDaoudi/Final-Project/assets/89942514/2b11477c-2173-4321-a690-a637b443cd1e)
 
@@ -24,7 +24,7 @@ Add dfs01 to the server manager
 
 # Installing File Services
 
-Install File Service role on dfs01, this can be done with the following powershell command:
+Install File Service role on dfs01, this can be done with the following PowerShell command:
 ```powershell
 Install-WindowsFeature File-Services
 ```
@@ -49,7 +49,7 @@ Before making the share, a share directory must be created as defined in the par
 ```powershell
 New-Item -ItemType Directory -Path C:\dfs1
 ```
-> Output should show successful creation of the directory
+> Output should show the successful creation of the directory
 
 Make the share using your newly configured params with the following command:
 ```powershell
@@ -62,7 +62,7 @@ New-SmbShare @Parameters
 # Installing DFS
 The first task is installing roles on the systems as listed below.
 
-On [mgmt01](https://github.com/AminDaoudi/Final-Project/wiki/mgmt1), run powershell as an elevated user and install the following features:
+On [mgmt01](https://github.com/AminDaoudi/Final-Project/wiki/mgmt1), run PowerShell as an elevated user and install the following features:
 ```powershell
 Install-WindowsFeature "FS-DFS-Namespace", "RSAT-DFS-Mgmt-Con", "FS-DFS-Replication"
 ```
@@ -74,18 +74,18 @@ Install-WindowsFeature "FS-DFS-Replication"
 **Make sure to install `DFS Replication` on [dfs02](https://github.com/AminDaoudi/Final-Project/wiki/dfs2).**
 
 ## Create A Namespace
-A GUI on [mgmt01](https://github.com/AminDaoudi/Final-Project/wiki/mgmt1) is provided to setup DFS, however it can also be done through powershell. To launch the tool, open `DFS Management`.
+A GUI on [mgmt01](https://github.com/AminDaoudi/Final-Project/wiki/mgmt1) is provided to set up DFS, however, it can also be done through powershell. To launch the tool, open `DFS Management`.
 
-1. In the console tree, right click the **Namespace** node, then click **New Namespace**
+1. In the console tree, right-click the **Namespace** node, then click **New Namespace**
 2. Locate the target server to install the Namespace Server, in this example, I will be using **mgmt01**
 3. Enter the a **Name** for the server, in this example, **dfsshare** is used. 
-4. Click the **Edit Settings** box below, select the bubble **All users have read and write permissions** and move on to the next step.
+4. Click the **Edit Settings** box below, select the bubble **All users have read and write permissions**, and move on to the next step.
 5. Select **Domain-based namespace** then click **Next** and **Create**.
 
 ## Create a folder in the DFS Namespace
-This folder represents the storage directory of the file system. To setup this folder, follow the instructions below:
+This folder represents the storage directory of the file system. To set up this folder, follow the instructions below:
 
-1. In the console tree under namespaces, right click the new namespace that was just created and select **New Folder**
+1. In the console tree under namespaces, right-click the new namespace that was just created and select **New Folder**
 2. Enter a **Name** for the folder, **SYS265** is the name used in this example.
 3. Click the **Add** button and enter the dfs server share path, again in this example: `\\dfs01\dfs1` & `\\dfs02\dfs2`. Once all servers are selected, press **Ok**.
 4. Select **Yes** when prompted to create a **Replication Group**

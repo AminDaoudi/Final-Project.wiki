@@ -1,6 +1,6 @@
 # Setting Up DFS
 ---
-In order to set up Windows DFS, we will need to network the system, and join it to the domain. We will do this using sconfig using the following settings:
+In order to set up Windows DFS, we will need to network the system and join it to the domain. We will do this using sconfig using the following settings:
 ```
 * Hostname:         dfs02
 * IP Address:       172.16.1.22/24
@@ -21,7 +21,7 @@ Add dfs02 to the server manager
 
 # Installing File Services
 
-Install File Service role on dfs01, this can be done with the following powershell command:
+Install File Service role on dfs01, this can be done with the following PowerShell command:
 ```powershell
 Install-WindowsFeature File-Services
 ```
@@ -29,7 +29,7 @@ Install-WindowsFeature File-Services
 
 # Create a Share
 
-Still using the remote powershell window, create a share. In this example I create a share called `dfs1` with a path to `D:\dfs1`, I give `Domain Admins` full access while restricting `Domain Users` to read only.
+Still using the remote powershell window, create a share. In this example I create a share called `dfs1` with a path to `D:\dfs1`, I give `Domain Admins` full access while restricting `Domain Users` to read-only.
 ```powershell
 $Parameters =@{
     Name = 'dfs2'
@@ -39,12 +39,12 @@ $Parameters =@{
 }
 ```
 
-Before making the share, a share directory must be created as defined in the parameters. To make the share dir, run the following command:
+Before making the share, a shared directory must be created as defined in the parameters. To make the share dir, run the following command:
 
 ```powershell
 New-Item -ItemType Directory -Path C:\dfs2
 ```
-> Output should show successful creation of the directory
+> Output should show the successful creation of the directory
 
 Make the share using your newly configured params with the following command:
 ```powershell
