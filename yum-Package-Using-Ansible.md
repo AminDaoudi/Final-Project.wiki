@@ -1,19 +1,15 @@
-Use Ansible to install an apt-package (neofetch):
+## **Use Ansible to install a yum package (nmap):**
 
-Create a yml file and install Neofetch using Ansible.
+Again, to talk about the inventory.txt file we created, it has all the boxes that are RHEL based systems under the [linux] tab. (the boxes highlighted): 
 
-![image](https://github.com/AminDaoudi/Final-Project/assets/89942514/319c1655-42a7-4bff-ae12-6412e6beb103)
+![image](https://github.com/AminDaoudi/Final-Project/assets/89942514/415a88a5-b54d-4c85-bd3a-128051d3d5d5)
 
+And so in order to install nmap on these boxes using ansible, we edited the same .yml file (yumaptinstall.yml) and added more to the ansible script: 
 
-Command to run the ansible file:
+![image](https://github.com/AminDaoudi/Final-Project/assets/89942514/ce5e6bef-4812-4d69-8fbc-76feef56c0a2)
 
-![image](https://github.com/AminDaoudi/Final-Project/assets/89942514/66535847-a958-440e-aed2-e274467c462f)
+So now when we run the ansible-playbook script, it should install the application (nmap) to the RHEL based systems. Here is what it looks like:
 
-The outcome should look like this:
+![image](https://github.com/AminDaoudi/Final-Project/assets/89942514/29d611a9-b821-405f-a249-ff9a6ca96ae0)
 
-![image](https://github.com/AminDaoudi/Final-Project/assets/89942514/ca3e7a2d-9c02-494a-8cba-bc954a1cb93d)
-
-The "TASK [Gathering Facts] tab shows each host its downloading Neofetch on. As you can see, it downloaded it on Debian-based systems and RHEL-based systems. 
-
-RHEL BASED SYSTEMS: 
-![image](https://github.com/AminDaoudi/Final-Project/assets/89942514/58b58d0e-1288-4b23-b5c6-4328e3fcfbb5)
+In this image, it is showing that it skipped RHEL based systems to install Neofetch on Debian based systems and it skipped Debian based systems to install nmap on RHEL based systems. Very nice tool for installing packages on different systems in linux.
