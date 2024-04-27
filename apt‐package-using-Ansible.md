@@ -1,4 +1,4 @@
-Use Ansible to install an apt-package (neofetch):
+## **Use Ansible to install an apt-package (neofetch):**
 
 To do this, we first we created an inventory.txt files that shows witch boxes are linux and witch boxes are windows. (highlighted debian based servers): 
 
@@ -14,6 +14,10 @@ Then, in order for it to install on Debian based systems we had to add the follo
 ![image](https://github.com/AminDaoudi/Final-Project/assets/89942514/5a3f255d-b686-4eeb-adb8-d7f3fb621ba1)
 
 When running the ansible playbook it should download in this case neofech for debian based systems.
+
+Asnible Playbook Command: 
+![image](https://github.com/AminDaoudi/Final-Project/assets/89942514/82600cad-71fe-48ae-a427-87495be11a41)
+
 ![image](https://github.com/AminDaoudi/Final-Project/assets/89942514/4215fd39-72ea-4025-942a-417344376026)
 
 This image is showing Neofetch installed on debian based system. It skipped dhcp01, dhcp02 and util01 because they are not debain based systems. 
