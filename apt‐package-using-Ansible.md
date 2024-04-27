@@ -1,6 +1,7 @@
 Use Ansible to install an apt-package (neofetch):
 
 To do this, we first we created an inventory.txt files that shows witch boxes are linux and witch boxes are windows. (highlighted debian based servers): 
+
 ![image](https://github.com/AminDaoudi/Final-Project/assets/89942514/7510794a-4afa-463d-83e0-d167f91ff138)
 
 
