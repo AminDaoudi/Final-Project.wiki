@@ -10,6 +10,8 @@ And so in order to install nmap on these boxes using ansible, we edited the same
 
 So now when we run the ansible-playbook script, it should install the application (nmap) to the RHEL based systems. Here is what it looks like:
 
+ANSIBLE PLAYBOOK SCRIPT: 
+![image](https://github.com/AminDaoudi/Final-Project/assets/89942514/90f801c5-a8e9-4f81-bd0a-13d85dd33227)
 ![image](https://github.com/AminDaoudi/Final-Project/assets/89942514/29d611a9-b821-405f-a249-ff9a6ca96ae0)
 
 In this image, it is showing that it skipped RHEL based systems to install Neofetch on Debian based systems and it skipped Debian based systems to install nmap on RHEL based systems. Very nice tool for installing packages on different systems in linux.
